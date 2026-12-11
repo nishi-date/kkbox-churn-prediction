@@ -1,2 +1,9 @@
 duckdb
 pandas
+numpy
+scikit-learn
+lightgbm
+shap
+statsmodels
+matplotlib
+joblib
