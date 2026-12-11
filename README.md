@@ -1,0 +1,2 @@
+# kkbox-churn-prediction
+音楽配信サービスKKBoxのユーザー離脱予測とリテンション施策立案
