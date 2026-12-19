@@ -17,7 +17,7 @@
 - **前処理・集計エンジン**: DuckDB
 - **データ処理**: pandas
 - **モデリング・SHAP分析・統計検出力分析**: LightGBM / SHAP / scikit-learn / statsmodels
-- **可視化**:　matplotlib / seaborn（Tableauは順次追加予定）
+- **可視化**:　matplotlib （Tableauは順次追加予定）
 
 ---
 
