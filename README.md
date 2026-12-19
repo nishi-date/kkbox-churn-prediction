@@ -23,7 +23,8 @@
 
 ## 3. リポジトリ構成
 ```text
-├── docs/kkbox_portfolio.pdf
+├── docs                              # プレゼン資料（PDF）
+├── images                            # 分析結果・可視化グラフ画像
 ├── notebooks/
 │   ├── kkbox_01_preprocessing.ipynb  # DuckDBによるデータ統合・クレンジング・データマート構築
 │   └── kkbox_02_eda.ipynb            # 3軸（契約・利用行動・会員属性）による仮説検証型EDA
