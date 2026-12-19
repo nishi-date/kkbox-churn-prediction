@@ -1,6 +1,8 @@
 # kkbox-churn-prediction
 音楽配信サービス「KKBox」のユーザー離脱（Churn）を予測し、データに基づいたリテンション施策の立案・インパクト試算までを行うデータ分析ポートフォリオです。
 
+**[分析・施策提言スライド (PDF)](./docs/kkbox_portfolio.pdf)**
+
 ---
 
 ## 1. プロジェクトの目的
@@ -21,7 +23,7 @@
 
 ## 3. リポジトリ構成
 ```text
-.
+├── docs/kkbox_portfolio.pdf
 ├── notebooks/
 │   ├── kkbox_01_preprocessing.ipynb  # DuckDBによるデータ統合・クレンジング・データマート構築
 │   └── kkbox_02_eda.ipynb            # 3軸（契約・利用行動・会員属性）による仮説検証型EDA
