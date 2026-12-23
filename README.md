@@ -35,7 +35,8 @@
 ├── README.md
 └── requirements.txt
 ```
-※使用データはKaggleの公開データセット[KKBox's Churn Prediction Challenge]（https://www.kaggle.com/c/kkbox-churn-prediction-challenge）を利用しています。生データ（CSV）および出力データマート（CSV / Parquet）は本リポジトリには含めていません。
+※使用データはKaggleの公開データセット[KKBox's Churn Prediction Challenge]（https://www.kaggle.com/c/kkbox-churn-prediction-challenge）を利用しています。
+生データ（CSV）および出力データマート（CSV / Parquet）は本リポジトリには含めていません。
 
 ---
 
