@@ -1,7 +1,7 @@
 # kkbox-churn-prediction
 音楽配信サービス「KKBox」のユーザー離脱（Churn）を予測し、データに基づいたリテンション施策の立案・インパクト試算までを行うデータ分析ポートフォリオです。
 
-**[分析・施策提言スライド (PDF)](./docs/kkbox_portfolio.pdf)**
+**[分析概要スライド (PDF)](./docs/kkbox_portfolio.pdf)**
 
 ---
 
